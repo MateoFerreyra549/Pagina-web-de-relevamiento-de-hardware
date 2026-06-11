@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Relevamiento de Hardware</title>
+</head>
+<body>
+    <h1>Formulario de Relevamiento de hardware</h1>
+
+    <a href="index.html">Volver</a>
+
+    <form>
+        <p>Nombre del cliente</p>
+        <input type="text">
+        <br><br>
+        <p>Fecha</p>
+        <input type="date">
+        <br><br>
+        <p>Tipo de equipo</p>
+        <select>
+            <option>PC</option>
+            <option>Notebook</option>
+            <option>Servidor</option>
+        </select>
+        <br><br>
+        <p>Marca del equipo</p>
+        <input type="text">
+        <br><br>
+        <p>Modelo</p>
+        <input type="text">
+        <br><br>
+        <p>Sistema Operativo</p>
+        <input type="text">
+        <br><br>
+        <p>Procesador</p>
+        <input type="text">
+        <br><br>
+        <p>Memoria RAM (GB)</p>
+        <input type="number">
+        <br><br>
+        <p>Capacidad del disco (GB)</p>
+        <input type="number">
+        <br><br>
+        <p>Estado general del equipo</p>
+        <select>
+            <option>Bueno</option>
+            <option>Mas o menos</option>
+            <option>Critico</option>
+        </select>
+
+        <br><br>
+        <p>¿El equipo enciende correctamente?</p>
+        <input type="radio" name="enciende"> Sí
+        <input type="radio" name="enciende"> No
+
+        <br><br>
+        <p>Problemas detectados</p>
+        <input type="checkbox"> Falla en el disco<br>
+        <input type="checkbox"> Sobrecalentamiento<br>
+        <input type="checkbox"> Ruido de los cooler<br>
+        <input type="checkbox"> No enciende
+        <br><br>
+        <p>Observaciones</p>
+        <textarea rows="5" cols="40"></textarea>
+        <br><br>
+        <button type="submit">Enviar</button>
+
+    </form>
+    <footer>
+        <p>Trabajo práctico de relevamiento de hardware</p>
+    </footer>
+</body>
+</html>
